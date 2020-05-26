@@ -1,5 +1,3 @@
-# loguetools
-
 **loguetools** are for manipulating Korg 'logue'-series synthesizer patches and patch libraries (what Korg calls programs and preset packs).
 
 They perform a few tasks:
