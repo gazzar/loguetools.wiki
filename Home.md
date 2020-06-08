@@ -3,7 +3,7 @@
 **loguetools** manipulates Korg 'logue'-series synthesizer patch libraries (what Korg calls program collections).
 
 It performs a few tasks:
-* Translation of patches from the (original) minilogue to the minilogue xd. See the [translation](#translation) section for a description and limitations.  
+* Translation of patches from the (original) minilogue to the minilogue xd. See the [translation](#translation-of-patches-from-minilogue-to-minilogue-xd) section for a description and limitations.  
 (For *minilogue xd*)
 * Bulk extraction of all patches in collections to separate patch files.  
 (For *minilogue*, *minilogue xd* and *prologue*)
