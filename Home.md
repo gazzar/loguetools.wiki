@@ -66,6 +66,13 @@ Even where they both implement some common hardware capability, knowing that the
 # Known problems
 * I haven't created minilogue patch packs that can be distributed. Thus most of the unit tests will fail. This may improve in future.
 
+# Build Notes
+Bundling into redistributable, executable files is done with PyInstaller. It is the same on Windows and macOS. Just activate the environment which has the dependencies available; PyInstaller, wxWindows, click, pytest, then run pyinstaller:  
+```bash
+(base) $ conda activate loguetools_gui
+(loguetools_gui) $ pyinstaller --clean --windowed --onefile main.spec
+```
+
 # Licenses
 See LICENSE.txt  
 Code released under the 3-clause BSD license.  
