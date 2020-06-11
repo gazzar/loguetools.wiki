@@ -1,6 +1,6 @@
 # loguetools
 
-**loguetools** manipulates Korg 'logue'-series synthesizer patch libraries (what Korg calls program collections).
+[**loguetools**](https://github.com/gazzar/loguetools) manipulates Korg 'logue'-series synthesizer patch libraries (what Korg calls program collections).
 
 It performs a few tasks:
 * Translation of patches from the (original) minilogue to the minilogue xd. See the [translation](#translation-of-patches-from-minilogue-to-minilogue-xd) section for a description and limitations.  
