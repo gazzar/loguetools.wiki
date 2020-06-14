@@ -6,7 +6,7 @@ It performs a few tasks:
 * Translation of patches from the (original) minilogue to the minilogue xd. See the [translation](#translation-of-patches-from-minilogue-to-minilogue-xd) section for a description and limitations.  
 (For *minilogue xd*)
 * Bulk extraction of all patches in collections to separate patch files.  
-(For *minilogue*, *minilogue xd* and *prologue*)
+(For *minilogue*, *minilogue xd*, *prologue*, *monologue*, and *KingKORG*)
 * Readable display of patch contents.  
 (For *minilogue* and *minilogue xd*)
 
@@ -38,7 +38,7 @@ pip will install the script entry points. All tools contain documention for para
 **dump** (For *minilogue* and *minilogue xd*)  
 Display the contents of a program or preset pack. -m generates md5 checksums for patches.
 
-**explode** (For *minilogue*, *minilogue xd* and *prologue*)  
+**explode** (For *minilogue*, *minilogue xd*, *prologue*, *monologue*, and *KingKORG*)  
 Bulk extraction of individual patches from libraries.
 
 **translate** (For *minilogue xd*)  
