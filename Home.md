@@ -69,8 +69,9 @@ Even where they both implement some common hardware capability, knowing that the
 # Build Notes
 Bundling into redistributable, executable files is done with PyInstaller. It is the same on Windows and macOS. Just activate the environment which has the dependencies available; PyInstaller, wxWindows, click, pytest, then run pyinstaller:  
 ```bash
+$ conda env create -f environment.yml
 (base) $ conda activate loguetools_gui
-(loguetools_gui) $ pyinstaller --clean --windowed --onefile main.spec
+(loguetools_gui) $ pyinstaller --clean main.spec
 ```
 
 # Licenses
